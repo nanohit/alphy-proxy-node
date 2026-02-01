@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: alphy-proxy-worker
+    env: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_SECRET
+        sync: false
+      - key: NODE_ID
+        sync: false
